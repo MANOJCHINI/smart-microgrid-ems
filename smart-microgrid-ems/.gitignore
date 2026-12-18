@@ -3,3 +3,8 @@ dist/
 .env
 .env.local
 .vercel/
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
