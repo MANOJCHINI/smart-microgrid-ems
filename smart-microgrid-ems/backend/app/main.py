@@ -14,7 +14,8 @@ app = FastAPI(
 # CORS setup for local React development
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
+    allow_origins=["http://localhost:5173",
+        "https://smart-microgrid-ems-iinl.vercel.app/"],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
