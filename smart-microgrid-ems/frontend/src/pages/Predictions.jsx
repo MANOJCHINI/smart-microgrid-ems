@@ -207,7 +207,7 @@ const Predictions = ({ data, loadForecast = [], solarForecast = [], onDatasetUpd
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
         {/* CHART 1: Load Forecast */}
         <ChartCard
-          title="Load Forecast — Next 24 Hours"
+          title="Load Forecast "
           subtitle={`Supervised learning load demand prediction vs actual values from ${activeFilename}`}
         >
           <div className="h-72 w-full pt-2">
@@ -244,7 +244,7 @@ const Predictions = ({ data, loadForecast = [], solarForecast = [], onDatasetUpd
 
         {/* CHART 2: Solar Generation Forecast */}
         <ChartCard
-          title="Solar Generation Forecast — Next 24 Hours"
+          title="Solar Generation Forecast"
           subtitle={`Short-term solar PV generation output model based on ${activeFilename}`}
         >
           <div className="h-72 w-full pt-2">
